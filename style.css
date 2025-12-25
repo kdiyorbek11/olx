@@ -1,0 +1,650 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 5px 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 800px;
+
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-button {
+    background-color: #007a7a;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.navbar {
+    width: 100%;
+    padding: 15px 40px;
+    background: #00282c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Koenigsegg {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.Lamborghiniveneno {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.BugattiBolide {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+
+.mulk {
+    display: inline-flex;
+}
+
+.ish {
+
+    display: inline-flex;
+}
+
+.supra {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.mc {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.f1 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.rolce {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.logo {
+    height: 40px;
+    margin-left: 300px;
+}
+
+.navb {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.link {
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
+
+.Audi {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.bmwimg {
+    width: 250px;
+    height: 250px;
+}
+
+.icon {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.Ferrari {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.btn {
+    background: rgb(255, 255, 255);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.808);
+}
+
+.bmw {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+.ii {
+    width: 300px;
+    height: 300px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.a {
+    background-color: blue;
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.b {
+    background-color: yellow;
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.d {
+    background-color: aqua;
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.e {
+    background-color: rgba(255, 102, 0, 0.932);
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.f {
+    background-color: rgba(243, 176, 52, 0.897);
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.g {
+    background-color: rgba(57, 35, 255, 0.644);
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.h {
+    background-color: rgb(167, 255, 255);
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.i {
+    background-color: bisque;
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.j {
+    background-color: gold;
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.k {
+    background-color: rgba(243, 176, 52, 0.897);
+    width: 100px;
+    cursor: pointer;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.categories {
+    display: flex;
+    gap: 25px;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+}
+
+.btn1 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn1:active {
+    transform: scale(0.9);
+}
+
+.btn1 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn2 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn2:active {
+    transform: scale(0.9);
+}
+
+.btn2 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn3 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn3:active {
+    transform: scale(0.9);
+}
+
+.btn3 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn4 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn4:active {
+    transform: scale(0.9);
+}
+
+.btn4 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn5 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn5:active {
+    transform: scale(0.9);
+}
+
+.btn5 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn6 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn6:active {
+    transform: scale(0.9);
+}
+
+.btn6 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn7 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn7:active {
+    transform: scale(0.9);
+}
+
+.btn7 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn8 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn8:active {
+    transform: scale(0.9);
+}
+
+.btn8 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn9 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn9:active {
+    transform: scale(0.9);
+}
+
+.btn9 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.btn10 {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+    align-items: center;
+    text-align: center;
+}
+
+.btn10:active {
+    transform: scale(0.9);
+}
+
+.btn10 h5 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.transport {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.bolalar {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.mulk {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.ish {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hayvonlar {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.uyvabog {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.elektrjihoz {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hizmatlar {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.modastil {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.xobbi {
+    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.topbar {
+    background: #083c3f;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.topbar img {
+    width: 30px;
+}
+
+.btn {
+    padding: 8px 20px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.hero {
+    background: #d6fff5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #333;
+}
+
+
+.info {
+    background: #f1f1f1;
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.info-box {
+    text-align: center;
+    max-width: 400px;
+}
+
+.info-box img {
+    width: 60px;
+    margin-bottom: 20px;
+}
+
+.info-box p {
+    color: #333;
+    font-size: 14px;
+}
+
+footer {
+    background: #f7f7f7;
+    padding: 50px 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.store img {
+    width: 140px;
+    margin-bottom: 10px;
+}
